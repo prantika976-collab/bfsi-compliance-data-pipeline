@@ -2,39 +2,53 @@
 
 ### Turning raw banking transactions into clean, structured, and analysis-ready data.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Scikit--learn-Preprocessing-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-Preprocessing-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Preprocessing-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-\<p align="center">   \<b>Data Engineering\</b> • \<b>Data Quality\</b> • \<b>Financial Analytics\</b> • \<b>Privacy-Aware Processing\</b> \</p>
+**Data Engineering** • **Data Quality** • **Financial Analytics** • **Privacy-Aware Processing**
 
 ---
 
 ## 📌 Project Overview
 
-Financial institutions work with enormous volumes of transaction data. Before this information can support meaningful analysis, it needs to be consistent, validated, structured, and reliable.
+Financial institutions process enormous volumes of transaction data every day. Before this information can support meaningful analysis, it needs to be consistent, validated, structured, and reliable.
 
 This project implements a **BFSI (Banking, Financial Services and Insurance) transaction data preprocessing pipeline** that transforms raw banking transaction records into a clean and analysis-ready dataset.
 
-Using Python and data-processing libraries, the pipeline performs data inspection, quality assessment, duplicate handling, datetime standardization, categorical encoding, numerical scaling, validation, and exploratory data analysis.
+Using Python and data-processing libraries, the pipeline performs:
 
-The focus is on building a structured and reusable data preparation workflow that can support downstream financial and compliance-oriented analytics.
+- Data inspection and quality assessment
+- Duplicate detection and handling
+- Date and time standardization
+- Missing-value handling
+- Categorical encoding
+- Numerical scaling
+- Data validation
+- Exploratory Data Analysis (EDA)
+
+The objective is to demonstrate how structured data engineering practices can improve financial data quality and support downstream compliance-oriented analytics.
 
 ## 📊 Dataset at a Glance
 
-| Attribute                        |                          Details |
-| -------------------------------- | -------------------------------: |
-| Dataset                          | Bank Transaction Fraud Detection |
-| Source                           |                           Kaggle |
-| Original records                 |                          200,000 |
-| Original features                |                               24 |
-| Fraud-labelled transactions      |                           10,088 |
-| Legitimate-labelled transactions |                          189,912 |
-| Fraud-labelled proportion        |                            5.04% |
+| Attribute | Details |
+|:---|---:|
+| Dataset | Bank Transaction Fraud Detection |
+| Source | Kaggle |
+| Original records | 200,000 |
+| Original features | 24 |
+| Fraud-labelled transactions | 10,088 |
+| Legitimate-labelled transactions | 189,912 |
+| Fraud-labelled proportion | 5.04% |
 
 🔗 **Dataset:** [Bank Transaction Fraud Detection – Kaggle](https://www.kaggle.com/datasets/marusagar/bank-transaction-fraud-detection)
 
-The dataset contains transaction, customer, account, merchant, device, geographical, and fraud-indicator information.
+The dataset contains transaction-level information covering customer, account, merchant, device, geographical, and fraud-indicator attributes.
 
 ## ⚙️ Pipeline Architecture
+
+The project follows a structured workflow, taking raw banking data through inspection, preprocessing, validation, and exploratory analysis.
 
 ```mermaid
 flowchart TD
@@ -57,17 +71,17 @@ flowchart TD
 ### 1. Data Ingestion & Quality Assessment
 
 - Load and inspect the original transaction dataset.
-- Examine dimensions, data types, distributions, and summary statistics.
+- Examine dataset dimensions, data types, distributions, and summary statistics.
 - Generate an initial data quality baseline.
-- Check missing values, duplicate records, and repeated transaction identifiers.
+- Check missing values, exact duplicate records, and repeated transaction identifiers.
 
 ### 2. Data Cleaning & Standardization
 
-- Handle exact duplicate records.
+- Detect and handle exact duplicate records.
 - Identify conflicting records associated with repeated transaction IDs.
 - Quarantine conflicting transaction-ID groups for review instead of arbitrarily retaining a record.
 - Standardize date and time fields.
-- Handle missing values and normalize categorical text representations.
+- Handle missing values and standardize categorical text representations.
 
 ### 3. Privacy-Aware Processing
 
@@ -87,7 +101,8 @@ flowchart TD
 - Validate transaction identifiers and fraud-label values.
 - Check missing values and numerical scaling ranges.
 - Verify the final dataset structure.
-- Generate data quality summaries and document the final output schema.
+- Generate data quality summaries.
+- Document the final output schema.
 
 ### 6. Exploratory Data Analysis
 
@@ -103,28 +118,28 @@ Explore transaction patterns across:
 
 The exploratory analysis highlights several patterns in the dataset:
 
-| Dimension                 | Observation                                                                                      |
-| ------------------------- | ------------------------------------------------------------------------------------------------ |
-| Transaction type          | Transfers recorded the highest fraud-labelled rate among the examined transaction types (5.19%). |
-| Device type               | Desktop transactions had the highest rate among examined device categories (5.10%).              |
-| Merchant category         | Clothing recorded the highest rate among examined merchant categories (5.20%).                   |
-| Account type              | Business accounts had the highest rate among examined account types (5.17%).                     |
-| Geographical distribution | Lakshadweep recorded the highest fraud-labelled transaction count in the state-level analysis.   |
+| Dimension | Observation |
+|:---|:---|
+| Transaction Type | Transfers recorded the highest fraud-labelled rate among the examined transaction types (5.19%). |
+| Device Type | Desktop transactions had the highest rate among examined device categories (5.10%). |
+| Merchant Category | Clothing recorded the highest rate among examined merchant categories (5.20%). |
+| Account Type | Business accounts had the highest rate among examined account types (5.17%). |
+| Geographical Distribution | Lakshadweep recorded the highest fraud-labelled transaction count in the state-level analysis. |
 
-These are descriptive observations from the dataset, not evidence of causal relationships or predictive performance.
+These findings are descriptive observations from the dataset. They do not establish causal relationships or represent predictive model performance.
 
 ## 🛠️ Technology Stack
 
-| Technology       | Purpose                        |
-| ---------------- | ------------------------------ |
-| Python           | Core programming               |
-| Pandas           | Data manipulation and cleaning |
-| NumPy            | Numerical operations           |
-| Matplotlib       | Data visualization             |
-| Seaborn          | Statistical visualization      |
-| Scikit-learn     | Encoding and numerical scaling |
-| Jupyter Notebook | Development and documentation  |
-| OpenPyXL         | Excel data ingestion           |
+| Technology | Application |
+|:---|:---|
+| Python | Core programming |
+| Pandas | Data manipulation and cleaning |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Encoding and numerical scaling |
+| Jupyter Notebook | Development and documentation |
+| OpenPyXL | Excel data ingestion |
 
 ## 📁 Repository Structure
 
@@ -162,11 +177,11 @@ pip install -r requirements.txt
 
 ### 3. Download the dataset
 
-Download the [Bank Transaction Fraud Detection dataset](https://www.kaggle.com/datasets/marusagar/bank-transaction-fraud-detection) and place the source Excel file in the `data/` directory.
+Download the [Bank Transaction Fraud Detection dataset](https://www.kaggle.com/datasets/marusagar/bank-transaction-fraud-detection).
 
-### 4. Run the notebook
+Place the downloaded source Excel file in the `data/` directory, using the filename expected by the notebook.
 
-Launch Jupyter Notebook:
+### 4. Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
@@ -199,10 +214,8 @@ The resulting dataset is intended to provide a structured foundation for further
 
 **Prantika Biswas**
 
-[GitHub](https://github.com/prantika976-collab)
+- [GitHub Profile](https://github.com/prantika976-collab)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Clean Data. Reliable Insights. Stronger Financial Analytics.\</b>
-\</p>
+### ✨ Clean Data. Reliable Insights. Stronger Financial Analytics.
