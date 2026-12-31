@@ -2,16 +2,9 @@
 
 ### Turning raw banking transactions into clean, structured, and analysis-ready data.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-Preprocessing-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Scikit--learn-Preprocessing-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-Preprocessing-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" /> \</p>
 
-<p align="center">
-  <b>Data Engineering</b> • <b>Data Quality</b> • <b>Financial Analytics</b> • <b>Privacy-Aware Processing</b>
-</p>
+\<p align="center">   \<b>Data Engineering\</b> • \<b>Data Quality\</b> • \<b>Financial Analytics\</b> • \<b>Privacy-Aware Processing\</b> \</p>
 
 ---
 
@@ -27,15 +20,15 @@ The focus is on building a structured and reusable data preparation workflow tha
 
 ## 📊 Dataset at a Glance
 
-| Attribute | Details |
-|---|---:|
-| Dataset | Bank Transaction Fraud Detection |
-| Source | Kaggle |
-| Original records | 200,000 |
-| Original features | 24 |
-| Fraud-labelled transactions | 10,088 |
-| Legitimate-labelled transactions | 189,912 |
-| Fraud-labelled proportion | 5.04% |
+| Attribute                        |                          Details |
+| -------------------------------- | -------------------------------: |
+| Dataset                          | Bank Transaction Fraud Detection |
+| Source                           |                           Kaggle |
+| Original records                 |                          200,000 |
+| Original features                |                               24 |
+| Fraud-labelled transactions      |                           10,088 |
+| Legitimate-labelled transactions |                          189,912 |
+| Fraud-labelled proportion        |                            5.04% |
 
 🔗 **Dataset:** [Bank Transaction Fraud Detection – Kaggle](https://www.kaggle.com/datasets/marusagar/bank-transaction-fraud-detection)
 
@@ -62,12 +55,14 @@ flowchart TD
 ## 🔬 Key Pipeline Components
 
 ### 1. Data Ingestion & Quality Assessment
+
 - Load and inspect the original transaction dataset.
 - Examine dimensions, data types, distributions, and summary statistics.
 - Generate an initial data quality baseline.
 - Check missing values, duplicate records, and repeated transaction identifiers.
 
 ### 2. Data Cleaning & Standardization
+
 - Handle exact duplicate records.
 - Identify conflicting records associated with repeated transaction IDs.
 - Quarantine conflicting transaction-ID groups for review instead of arbitrarily retaining a record.
@@ -75,24 +70,29 @@ flowchart TD
 - Handle missing values and normalize categorical text representations.
 
 ### 3. Privacy-Aware Processing
+
 - Remove direct personal identifiers, including customer names, contact details, and email addresses, from the exported analytical dataset.
 - Retain necessary transaction and account attributes for analysis.
 - Treat customer identifiers and transaction-level information as sensitive data.
 
 ### 4. Feature Transformation
+
 - Apply one-hot encoding to selected categorical features.
 - Use Min-Max scaling for numerical attributes.
 - Preserve original transaction amount and account balance values.
 - Create separate scaled versions of monetary fields for transformed analysis.
 
 ### 5. Validation & Quality Reporting
+
 - Validate transaction identifiers and fraud-label values.
 - Check missing values and numerical scaling ranges.
 - Verify the final dataset structure.
 - Generate data quality summaries and document the final output schema.
 
 ### 6. Exploratory Data Analysis
+
 Explore transaction patterns across:
+
 - Fraud-labelled and legitimate-labelled transactions.
 - Transaction types and device categories.
 - Merchant categories and account types.
@@ -103,37 +103,37 @@ Explore transaction patterns across:
 
 The exploratory analysis highlights several patterns in the dataset:
 
-| Dimension | Observation |
-|---|---|
-| Transaction type | Transfers recorded the highest fraud-labelled rate among the examined transaction types (5.19%). |
-| Device type | Desktop transactions had the highest rate among examined device categories (5.10%). |
-| Merchant category | Clothing recorded the highest rate among examined merchant categories (5.20%). |
-| Account type | Business accounts had the highest rate among examined account types (5.17%). |
-| Geographical distribution | Lakshadweep recorded the highest fraud-labelled transaction count in the state-level analysis. |
+| Dimension                 | Observation                                                                                      |
+| ------------------------- | ------------------------------------------------------------------------------------------------ |
+| Transaction type          | Transfers recorded the highest fraud-labelled rate among the examined transaction types (5.19%). |
+| Device type               | Desktop transactions had the highest rate among examined device categories (5.10%).              |
+| Merchant category         | Clothing recorded the highest rate among examined merchant categories (5.20%).                   |
+| Account type              | Business accounts had the highest rate among examined account types (5.17%).                     |
+| Geographical distribution | Lakshadweep recorded the highest fraud-labelled transaction count in the state-level analysis.   |
 
 These are descriptive observations from the dataset, not evidence of causal relationships or predictive performance.
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| Python | Core programming |
-| Pandas | Data manipulation and cleaning |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| Scikit-learn | Encoding and numerical scaling |
-| Jupyter Notebook | Development and documentation |
-| OpenPyXL | Excel data ingestion |
+| Technology       | Purpose                        |
+| ---------------- | ------------------------------ |
+| Python           | Core programming               |
+| Pandas           | Data manipulation and cleaning |
+| NumPy            | Numerical operations           |
+| Matplotlib       | Data visualization             |
+| Seaborn          | Statistical visualization      |
+| Scikit-learn     | Encoding and numerical scaling |
+| Jupyter Notebook | Development and documentation  |
+| OpenPyXL         | Excel data ingestion           |
 
 ## 📁 Repository Structure
 
 ```text
 bfsi-compliance-data-pipeline/
 │
-├── 📓 bfsi_compliance_data_pipeline_final.ipynb
+├── 📓 bfsi_compliance_data_pipeline.ipynb
 │
-├── 📄 BFSI_Compliance_Automation_Project_Report_Final.pdf
+├── 📄 BFSI_Compliance_Automation_Project_Report.pdf
 │
 ├── 📄 requirements.txt
 │
@@ -172,13 +172,14 @@ Launch Jupyter Notebook:
 jupyter notebook
 ```
 
-Open `bfsi_compliance_data_pipeline_final.ipynb` and execute the cells in sequence.
+Open `bfsi_compliance_data_pipeline.ipynb` and execute the cells in sequence.
 
 ## 🎯 Project Scope & Limitations
 
 This project focuses on **batch-based data preprocessing, quality assessment, and exploratory analysis**.
 
 It does not implement:
+
 - Predictive fraud classification or machine learning models.
 - Real-time transaction monitoring.
 - Automated KYC/AML verification or regulatory decision-making.
@@ -202,6 +203,6 @@ The resulting dataset is intended to provide a structured foundation for further
 
 ---
 
-<p align="center">
-  <b>Clean Data. Reliable Insights. Stronger Financial Analytics.</b>
-</p>
+\<p align="center">
+&#x20; \<b>Clean Data. Reliable Insights. Stronger Financial Analytics.\</b>
+\</p>
